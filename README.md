@@ -1,1 +1,3 @@
-# remotexx
+{
+  "updateUrl": "https://remote.xwinzj.de"
+}
